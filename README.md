@@ -26,8 +26,8 @@ Sans publicité, sans abonnement, sans compte.
 | **Nettoyer** | Fichiers temporaires, caches, journaux, shaders, corbeille (avec un aperçu de ce qu'elle contient). Tu vois ce qui sera supprimé avant de confirmer. |
 | **Pilotes** | Inventaire de tes pilotes, mises à jour via Windows Update et NVIDIA, sauvegarde avant installation, historique. Si une mise à jour échoue, la raison est expliquée. |
 | **Démarrage** | Les programmes qui se lancent avec Windows (registre, dossiers Démarrage, applications du Store), avec leur impact sur le démarrage (faible, moyen, élevé). Rien n'est supprimé, tu peux tout réactiver. |
-| **Programmes** | Les programmes installés, triés par taille, désinstallation en lot : chaque désinstalleur attend la fin du précédent, jeux Steam compris. |
-| **Disque** | Où part l'espace, dossier par dossier, en couleurs. Les éléments vont à la corbeille ; les restes de programmes désinstallés se suppriment en deux clics depuis l'accueil, et chaque refus dit quoi faire à la place. |
+| **Programmes** | Les programmes installés, triés par taille, désinstallation en lot : chaque désinstalleur attend la fin du précédent, jeux Steam compris, avec l'avancement (« 2 sur 4 ») et l'état de chaque programme. |
+| **Disque** | Où part l'espace, dossier par dossier, en couleurs, avec l'avancement de l'analyse. Les éléments vont à la corbeille ; les restes de programmes désinstallés se suppriment en deux clics depuis l'accueil, et chaque refus dit quoi faire à la place. Clés USB analysées sans rien y supprimer, chemin d'un dossier copiable en un clic. |
 | **Confidentialité** | 11 réglages de vie privée de Windows, avec retour exact à l'état d'origine. |
 | **Sécurité** | L'état de ta protection (antivirus, pare-feu, mises à jour, TPM, BitLocker), une analyse avec Windows Defender et son avancement, et 10 réglages pour renforcer Windows, chacun expliqué au survol. |
 
@@ -39,6 +39,7 @@ L'**Accueil** dit d'abord ce qu'il reste à faire, du plus utile au moins utile,
 - **Prudent** : une confirmation avant d'agir, des sauvegardes avant de modifier, des éléments système protégés, et la corbeille plutôt que la suppression définitive.
 - **Sobre** : aucune télémétrie, aucun service en tâche de fond. Seule connexion réseau hors pilotes : la recherche d'une nouvelle version au démarrage, désactivable.
 - **Cohérent** : même fenêtre, mêmes boutons, même thème (clair, sombre ou automatique selon Windows, au choix dans les Réglages) pour les sept modules.
+- **Adapté à ton écran** : sur un portable affiché à 125 ou 150 %, la fenêtre passe en taille compacte et tout reste visible.
 
 ## Téléchargement
 
@@ -58,7 +59,7 @@ Au démarrage, CleanCore regarde s'il existe une nouvelle version et affiche un 
 - **Suppression par handle vérifié**, liens et jonctions refusés.
 - **Désinstallation** : commande MSI reconstruite depuis l'identifiant, programmes de ton compte lancés sans droits élevés.
 - **Registre** : liste fixe de réglages, avec sauvegarde de l'état d'origine.
-- **Disque** : corbeille uniquement, dossiers système et personnels protégés ; dans Program Files, seuls les restes de programmes désinstallés.
+- **Disque** : corbeille uniquement, dossiers système et personnels protégés ; dans Program Files, seuls les restes de programmes désinstallés ; rien n'est supprimé sur une clé USB.
 - **Sécurité** : l'antivirus reste Windows Defender, piloté par ses propres commandes ; état d'origine sauvegardé avant chaque réglage, jamais d'exclusion ajoutée.
 - Chaque Release contient `SHA256SUMS.txt` pour contrôler ton téléchargement :
 
